@@ -58,7 +58,7 @@ The main notebook contains Colab-specific code to mount Google Drive. If you run
 
 ## Important: Colab vs local path differences
 
-In `Final Maternal Risk Analysis-Everistus Onyekaba.ipynb`, the dataset is currently loaded from a Google Drive path (Colab), e.g.:
+In `Maternal Risk Analysis.ipynb`, the dataset is currently loaded from a Google Drive path (Colab), e.g.:
 
 ```python
 data = pd.read_csv("/content/drive/MyDrive/Assessment/Applied AI/data/Maternal Health Risk Data Set.csv")
